@@ -239,7 +239,8 @@ def generate_top_repos_document(categories: Dict[str, List[RepoData]], output_pa
                 # Prepare fields
                 name = f'[{repo.name}]({repo.url})'
                 description = repo.description[:100] + '...' if len(repo.description) > 100 else repo.description
-                description = description.replace('|', '\\|').replace('\n', ' ')  # Escape pipes and newlines
+                # Escape markdown special characters in table cells
+                description = description.replace('|', '\\|').replace('\n', ' ').replace('[', '\\[').replace(']', '\\]')
                 langs = ', '.join(sorted(repo.languages)) if repo.languages else 'N/A'
                 
                 f.write(f'| {rank} | {name} | {description} | {langs} | {repo.count} |\n')

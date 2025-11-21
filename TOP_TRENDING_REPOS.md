@@ -1307,7 +1307,7 @@ This document shows the top 100 most trending repositories in each category.
 | 88 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 📨 Schedule social media posts, measure them, exchange with other members and get a lot of help from ... | typescript | 47 |
 | 89 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a single image | python | 47 |
 | 90 | [tranek/GASDocumentation](https://github.com/tranek/GASDocumentation) | My understanding of Unreal Engine 5's GameplayAbilitySystem plugin with a simple multiplayer sample ... | cpp | 47 |
-| 91 | [dtolnay/proc-macro-workshop](https://github.com/dtolnay/proc-macro-workshop) | Learn to write Rust procedural macros  [Rust Latam conference, Montevideo Uruguay, March 2019] | rust | 47 |
+| 91 | [dtolnay/proc-macro-workshop](https://github.com/dtolnay/proc-macro-workshop) | Learn to write Rust procedural macros  \[Rust Latam conference, Montevideo Uruguay, March 2019\] | rust | 47 |
 | 92 | [tensorflow/magenta](https://github.com/tensorflow/magenta) | Magenta: Music and Art Generation with Machine Intelligence | python | 46 |
 | 93 | [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) | Ultimate camera streaming application with support RTSP, RTMP, HTTP-FLV, WebRTC, MSE, HLS, MP4, MJPE... | go | 45 |
 | 94 | [putyy/res-downloader](https://github.com/putyy/res-downloader) | 网络资源嗅探资源下载器，支持: 微信视频号下载、网页抖音无水印下载、网页快手无水印视频下载、酷狗音乐下载等网络资源拦截下载! | go, typescript | 45 |
@@ -1368,7 +1368,7 @@ This document shows the top 100 most trending repositories in each category.
 | 42 | [traefik/traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | go | 129 |
 | 43 | [monero-project/monero](https://github.com/monero-project/monero) | Monero: the secure, private, untraceable cryptocurrency | cpp | 126 |
 | 44 | [casbin/casbin](https://github.com/casbin/casbin) | An authorization library that supports access control models like ACL, RBAC, ABAC in Golang: https:/... | go | 121 |
-| 45 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base tha... | typescript | 121 |
+| 45 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced \[ə‘fain\]) is a next-gen knowledge base tha... | typescript | 121 |
 | 46 | [netbirdio/netbird](https://github.com/netbirdio/netbird) | Connect your devices into a secure WireGuard®-based overlay network with SSO, MFA and granular acces... | go | 110 |
 | 47 | [AzureAD/microsoft-authentication-library-for-js](https://github.com/AzureAD/microsoft-authentication-library-for-js) | Microsoft Authentication Library (MSAL) for JS | javascript, typescript | 110 |
 | 48 | [ssloy/tinyrenderer](https://github.com/ssloy/tinyrenderer) | A brief computer graphics / rendering course | cpp | 106 |
@@ -1413,7 +1413,7 @@ This document shows the top 100 most trending repositories in each category.
 | 87 | [snail007/goproxy](https://github.com/snail007/goproxy) | 🔥 Proxy is a high performance HTTP(S) proxies, SOCKS5 proxies,WEBSOCKET, TCP, UDP proxy server imple... | go | 65 |
 | 88 | [linkerd/linkerd2](https://github.com/linkerd/linkerd2) | Ultralight, security-first service mesh for Kubernetes. Main repo for Linkerd 2.x. | go | 63 |
 | 89 | [p4gefau1t/trojan-go](https://github.com/p4gefau1t/trojan-go) | Go实现的Trojan代理，支持多路复用/路由功能/CDN中转/Shadowsocks混淆插件，多平台，无依赖。A Trojan proxy written in Go. An unidentifia... | go | 62 |
-| 90 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | Python SDK, Proxy Server to call 100+ LLM APIs using the OpenAI format - [Bedrock, Azure, OpenAI, Ve... | python | 62 |
+| 90 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | Python SDK, Proxy Server to call 100+ LLM APIs using the OpenAI format - \[Bedrock, Azure, OpenAI, Ve... | python | 62 |
 | 91 | [facebook/proxygen](https://github.com/facebook/proxygen) | A collection of C++ HTTP libraries including an easy to use HTTP server. | cpp | 62 |
 | 92 | [Morhaus/dispatch-proxy](https://github.com/Morhaus/dispatch-proxy) | Combine internet connections, increase your download speed | coffeescript | 60 |
 | 93 | [Shopify/toxiproxy](https://github.com/Shopify/toxiproxy) | ⏰ 🔥 A TCP proxy to simulate network and system conditions for chaos and resiliency testing | go | 59 |
@@ -1528,7 +1528,7 @@ This document shows the top 100 most trending repositories in each category.
 | 95 | [lazyprogrammer/machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) | A collection of machine learning examples and tutorials. | python | 44 |
 | 96 | [andrewminer/crafting-guide](https://github.com/andrewminer/crafting-guide) | The ultimate step-by-step guide to make anything in Minecraft | coffeescript | 44 |
 | 97 | [verekia/js-stack-from-scratch](https://github.com/verekia/js-stack-from-scratch) | V2 release!   Step-by-step tutorial to build a modern JavaScript stack. | javascript | 42 |
-| 98 | [sczhou/CodeFormer](https://github.com/sczhou/CodeFormer) | [NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer | python | 41 |
+| 98 | [sczhou/CodeFormer](https://github.com/sczhou/CodeFormer) | \[NeurIPS 2022\] Towards Robust Blind Face Restoration with Codebook Lookup Transformer | python | 41 |
 | 99 | [google/syzkaller](https://github.com/google/syzkaller) | syzkaller is an unsupervised coverage-guided kernel fuzzer | go | 41 |
 | 100 | [graphql/graphql-js](https://github.com/graphql/graphql-js) | A reference implementation of GraphQL for JavaScript | javascript, typescript | 41 |
 
@@ -1736,7 +1736,7 @@ This document shows the top 100 most trending repositories in each category.
 | 89 | [shuttle-hq/shuttle](https://github.com/shuttle-hq/shuttle) | Deploy Rust apps with a single Cargo command | rust | 33 |
 | 90 | [grafana/tempo](https://github.com/grafana/tempo) | Grafana Tempo is a high volume, minimal dependency distributed tracing backend. | go | 32 |
 | 91 | [jroimartin/gocui](https://github.com/jroimartin/gocui) | Minimalist Go package aimed at creating Console User Interfaces. | go | 32 |
-| 92 | [asaskevich/govalidator](https://github.com/asaskevich/govalidator) | [Go] Package of validators and sanitizers for strings, numerics, slices and structs | go | 32 |
+| 92 | [asaskevich/govalidator](https://github.com/asaskevich/govalidator) | \[Go\] Package of validators and sanitizers for strings, numerics, slices and structs | go | 32 |
 | 93 | [electron-userland/electron-builder](https://github.com/electron-userland/electron-builder) | A complete solution to package and build a ready for distribution Electron app with “auto update” su... | javascript, typescript | 31 |
 | 94 | [atom/language-sass](https://github.com/atom/language-sass) | Sass package for Atom | coffeescript | 31 |
 | 95 | [abe33/atom-pigments](https://github.com/abe33/atom-pigments) | An Atom package to display colors in project and files. | coffeescript | 30 |

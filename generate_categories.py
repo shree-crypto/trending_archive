@@ -6,8 +6,8 @@ categorized reference document.
 import os
 import re
 from collections import defaultdict
-from os.path import join, dirname, exists
-from typing import Dict, List, Set, Tuple
+from os.path import join, dirname
+from typing import Dict, List, Set
 
 
 class RepoData:
